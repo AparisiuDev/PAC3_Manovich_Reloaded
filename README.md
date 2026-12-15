@@ -38,7 +38,9 @@ Resumint, *Incredibox* mostra com el programari pot condensar regles de composic
 Tant ***Teardown*** com ***Incredibox*** il·lustren com el programari contemporani hibrida llenguatges per generar noves dinàmiques creatives mai vistes: el primer des de la simulació física i material en temps real; el segon des de la fusió lúdica entre seqüenciació sonora i animació interactiva.
 
 ### Recursos i enllaços
-- Lloc web oficial de *Teardown*: [https://teardowngame.com/](https://teardowngame.com/)
-- Lloc web oficial d'*Incredibox*: [https://www.incredibox.com/](https://www.incredibox.com/)
+- [Lloc web oficial de *Teardown*](https://teardowngame.com/)
+- [Lloc web oficial d'*Incredibox*](https://www.incredibox.com/)
+- [Origen d'imatges de *Teardown*](https://steamcommunity.com/app/1167630)
+- [Origen d'imatges d'*Incredibox*](https://steamcommunity.com/app/1545450)
 - **Llicència:** Creative Commons Reconeixement (CC BY 4.0)
 
