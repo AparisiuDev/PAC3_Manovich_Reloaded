@@ -11,11 +11,11 @@ En *El software toma el mando*, Lev Manovich argumenta que els nous mitjans no s
 Aquest assaig analitza dos casos recents des d'aquesta perspectiva: el videojoc **Teardown** i l'experiència audiovisual interactiva **Incredibox**. Tots dos mostren com el programari redefineix la relació entre codi, representació visual i acció de l'usuari.
 
 ## 1. *Teardown*: simulació física, vòxels i imatge emergent
-*Teardown*, desenvolupat per Tuxedo Labs, és un videojoc que hibrida la **representació gràfica en vòxels**, un **motor de simulació física** de cossos rígids i estructures, i un **sistema de propagació ambiental** que modela el foc, el fum, l'aigua i els danys materials en temps real. A diferència de molts videojocs convencionals on els escenaris funcionen principalment com a decorats estàtics o entorns tancats amb animacions predefinides per a la destrucció o manipulació d'aqests, aquí l'entorn és manipulable de manera contínua i fragmentària.
+*Teardown*, desenvolupat per Tuxedo Labs, és un videojoc que hibrida la **representació gràfica en vòxels**, un **motor de simulació física** de cossos rígids i estructures, i un **sistema de propagació ambiental** que modela el foc, el fum, l'aigua i els danys materials en temps real. A diferència de molts videojocs convencionals on els escenaris funcionen principalment com a decorats estàtics o entorns tancats amb animacions predefinides per a la destrucció o manipulació d'aquests, aquí l'entorn és manipulable de manera contínua i fragmentària.
 
 ![Teardown Image Number 1](img/teardown1.png)
 
-Aquesta fusió canvia la naturalesa mateixa de la imatge en pantalla. Quan el jugador dispara, fa explotar elements, condueix vehicles o talla una estructura amb un bufador, el programari no es limita a reproduir una seqüència tancada o **predifinida**, si no que calcula en directe quins **vòxels** (pixels en 3D) segueixen units, quins perden suport estructural, com es cauen o s'esquerden les peces i com s'estén el foc sobre diferents materials. La imatge final que veu el jugador en la pantalla no és una simple il·lustració decorativa, sinó la **conseqüència** visual d'un sistema físic i de regles que evoluciona a cada fotograma.
+Aquesta fusió canvia la naturalesa mateixa de la imatge en pantalla. Quan el jugador dispara, fa explotar elements, condueix vehicles o talla una estructura amb un bufador, el programari no es limita a reproduir una seqüència tancada o **predefinida**, sinó que calcula en directe quins **vòxels** (píxels en 3D) segueixen units, quins perden suport estructural, com cauen o s'esquerden les peces i com s'estén el foc sobre diferents materials. La imatge final que veu el jugador en la pantalla no és una simple il·lustració decorativa, sinó la **conseqüència** visual d'un sistema físic i de regles que evoluciona a cada fotograma.
 
 ![Teardown Image Number 2](img/teardown2.png)
 
@@ -35,7 +35,7 @@ El component híbrid d'*Incredibox* cau en la traducció visual i interactiva de
 
 ![Incredibox Image Number 1](img/incredibox1.png)
 
-Des de la perspectiva de Manovich, aquest cas il·lustra molt bé l'**automatització** i la **variabilitat**. L'automatització actua en la sincronització rítmica: el programari manté els bucles alineats en el compàs i facilita que les combinacions sonin coherents, reduint la barrera tècnica que sovint repèl qui no té formació musical prèvia. Tanmateix, la quantitat immensa de variables i d'elements que es poden manipular, permet provar infinites mescles, silenciar veus, activar efectes especials o descobrir combinacions que desbloquegen animacions i secrets, convertint la creació sonora en un procés exploratori que recompensa la creativiatat.
+Des de la perspectiva de Manovich, aquest cas il·lustra molt bé l'**automatització** i la **variabilitat**. L'automatització actua en la sincronització rítmica: el programari manté els bucles alineats en el compàs i facilita que les combinacions sonin coherents, reduint la barrera tècnica que sovint repel qui no té formació musical prèvia. Tanmateix, la quantitat immensa de variables i d'elements que es poden manipular, permet provar infinites mescles, silenciar veus, activar efectes especials o descobrir combinacions que desbloquegen animacions i secrets, convertint la creació sonora en un procés exploratori que recompensa la creativitat.
 
 ![Incredibox Image Number 2](img/incredibox2.png)
 
@@ -48,6 +48,10 @@ Resumint, *Incredibox* mostra com el programari pot condensar regles de composic
 ## Conclusió i recursos multimèdia
 
 Tant ***Teardown*** com ***Incredibox*** il·lustren com el programari contemporani hibrida llenguatges per generar noves dinàmiques creatives mai vistes: el primer des de la simulació física i material en temps real; el segon des de la fusió lúdica entre seqüenciació sonora i animació interactiva.
+
+### Ús de IA
+
+La IA s'ha utilitzat durant el tram final de la redacció textual per corregir errors ortogràfics.
 
 ### Recursos i enllaços
 - [Lloc web oficial de *Teardown*](https://teardowngame.com/)
