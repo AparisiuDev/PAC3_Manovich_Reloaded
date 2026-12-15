@@ -49,7 +49,7 @@ Resumint, *Incredibox* mostra com el programari pot condensar regles de composic
 
 Tant ***Teardown*** com ***Incredibox*** il·lustren com el programari contemporani hibrida llenguatges per generar noves dinàmiques creatives mai vistes: el primer des de la simulació física i material en temps real; el segon des de la fusió lúdica entre seqüenciació sonora i animació interactiva.
 
-### Ús de IA
+## Ús de IA
 
 La IA s'ha utilitzat durant el tram final de la redacció textual per corregir errors ortogràfics.
 
