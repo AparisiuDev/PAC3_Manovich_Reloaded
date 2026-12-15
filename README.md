@@ -1,4 +1,4 @@
-# **PAC3** || Manovich Reloaded: Hibridació del programari en *Teardown* i *Incredibox*
+# PAC3 || Manovich Reloaded: Hibridació del programari en *Teardown* i *Incredibox*
 
 **Autor:** Biel Aparicio Torné
 
