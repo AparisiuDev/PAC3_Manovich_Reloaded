@@ -4,8 +4,6 @@
 
 **Assignatura:** Cultura Digital (PAC 3)
 
-**Llicència:** Creative Commons Reconeixement (CC BY 4.0)
-
 ## Introducció
 
 En *El software toma el mando*, Lev Manovich argumenta que els nous mitjans no són només una suma de formats antics, sinó el resultat de l'aplicació de tècniques de programari a llenguatges culturals previs. Quan aquestes tècniques es combinen i s'intercanvien entre entorns abans separats, es produeix la **hibridació**.
@@ -34,3 +32,13 @@ Des de la perspectiva de Manovich, aquest cas il·lustra molt bé l'**automatitz
 A més, la hibridació entre animació, música i joc transforma la relació de l'usuari amb l'ordinador. El dispositiu deixa de ser una eina reservada a programari especialitzat i es converteix en un instrument audiovisual immediat, accessible des del navegador o el mòbil, on l'experimentació visual i l'escolta es retroalimenten constantment. Aquesta democratització no elimina la capacitat expressiva, sinó que la desplaça cap a la combinació, la imaginació i el joc.
 
 Resumint, *Incredibox* mostra com el programari pot condensar regles de composició, animació de personatges i mecàniques interactives en una experiència senzilla però expressiva. La frontera entre escoltar música, animar personatges i jugar es dilueix dins d'una mateixa superfície digital. Això també es fa evident quan la mescla deixa de ser un simple experiment aïllat i esdevé una peça compartible, gravada o representada en directe dins de l'entorn del programa. L'usuari pot alterar l'ordre de les entrades, jugar amb el silenci o el contrast i construir elements sonors i visuals sense haver de dominar una habilitat extensa d'àudio digital ni un programa d'animació tradicional. Així, el programari no només redueix la complexitat tècnica de l'ofici, sinó que converteix la composició i el moviment en una pràctica ràpida, oberta a la improvisació i fàcil de reconèixer tant a l'oïda com a la vista.
+
+## Conclusió i recursos multimèdia
+
+Tant ***Teardown*** com ***Incredibox*** il·lustren com el programari contemporani hibrida llenguatges per generar noves dinàmiques creatives mai vistes: el primer des de la simulació física i material en temps real; el segon des de la fusió lúdica entre seqüenciació sonora i animació interactiva.
+
+### Recursos i enllaços
+- Lloc web oficial de *Teardown*: [https://teardowngame.com/](https://teardowngame.com/)
+- Lloc web oficial d'*Incredibox*: [https://www.incredibox.com/](https://www.incredibox.com/)
+- **Llicència:** Creative Commons Reconeixement (CC BY 4.0)
+
