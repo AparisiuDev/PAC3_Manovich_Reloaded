@@ -17,11 +17,11 @@ Aquest assaig analitza dos casos recents des d'aquesta perspectiva: el videojoc 
 
 Aquesta fusió canvia la naturalesa mateixa de la imatge en pantalla. Quan el jugador dispara, fa explotar elements, condueix vehicles o talla una estructura amb un bufador, el programari no es limita a reproduir una seqüència tancada o **predifinida**, si no que calcula en directe quins **vòxels** (pixels en 3D) segueixen units, quins perden suport estructural, com es cauen o s'esquerden les peces i com s'estén el foc sobre diferents materials. La imatge final que veu el jugador en la pantalla no és una simple il·lustració decorativa, sinó la **conseqüència** visual d'un sistema físic i de regles que evoluciona a cada fotograma.
 
-![Teardown Image Number 1](img/teardown2.png)
+![Teardown Image Number 2](img/teardown2.png)
 
 Si analitzem *Teardown* amb els principis del programari de Manovich, la **modularitat** i la **variabilitat** hi tenen un pes determinant. El món es compon d'unitats reconfigurables que es poden alterar, trencar o desplaçar de múltiples maneres, generant situacions imprevisibles fins i tot dins d'una mateixa missió o recorregut, fent que cada experiencia de cada jugador sigui única. Aquest comportament no lineal obliga el jugador a observar l'entorn com un sistema dinàmic de forces i connexions, planificant rutes d'escapada o rutes de destrucció que canvien a mesura que l'escenari es degrada o evoluciona.
 
-![Teardown Image Number 1](img/teardown3.png)
+![Teardown Image Number 3](img/teardown3.png)
 
 També s'hi manifesta amb claredat la **transcodificació** pròpia dels nous mitjans. Allò que l'usuari percep com una paret en flames, un sostre que cedeix o una columna que es desmunta en milers de petits fragments (**vòxels**) és, a nivell computacional, càlculs de física, paràmetres de material i il·luminació en temps real que es tradueixen mútuament. L'arquitectura i la matèria deixen de ser un ornament de fons passiu per convertir-se en una eina increiblement flexible i interactiva on l'error, la física i la improvisació del jugador tenen conseqüències visibles i persistents dins de l'espai del joc. Això també es nota en la planificació i el ritme del joc: el jugador no només observa una destrucció espectacular, sinó que aprèn a utilitzar-la com a eina d'acció dins del sistema. Obrir una drecera entre habitacions, desfer-se d'un mur per escurçar un recorregut o encendre un foc per alterar la dinàmica d'una missió, demostra que el programari converteix la física i l'espai en un llenguatge interactiu viu, on cada decisió deixa una empremta real i canvia les possibilitats del moment següent.
 
