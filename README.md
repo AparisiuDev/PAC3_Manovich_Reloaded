@@ -1,4 +1,4 @@
-# PAC3 — Manovich Reloaded: Hibridació del programari en *Teardown* i *Incredibox*
+# PAC3 - Manovich Reloaded: Hibridació del programari en *Teardown* i *Incredibox*
 
 **Autor:** Biel Aparicio Torné
 
@@ -51,7 +51,7 @@ Tant ***Teardown*** com ***Incredibox*** il·lustren com el programari contempor
 
 ## Ús de IA
 
-La IA s'ha utilitzat durant el tram final de la redacció textual per corregir errors ortogràfics.
+La IA s'ha utilitzat el tram final de la redacció textual per corregir errors ortogràfics.
 
 ### Recursos i enllaços
 - [Lloc web oficial de *Teardown*](https://teardowngame.com/)
